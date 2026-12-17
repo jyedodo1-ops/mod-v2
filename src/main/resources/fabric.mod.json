@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "duelist",
+	"version": "${version}",
+	"name": "Duelist",
+	"description": "Softer sword knockback and a timed parry. Right-click with a sword just before a melee hit lands to negate it and throw your attacker off balance.",
+	"authors": ["You"],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.duelist.Duelist"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
